@@ -208,7 +208,10 @@ function App() {
               <div className="hero-minimal-stack">
                 <span>React</span><i />
                 <span>Node.js</span><i />
-                <span>Python</span>
+                <span>Python</span><i />
+                <span>HTML</span><i />
+                <span>CSS</span><i />
+                <span>Tailwind CSS</span>
               </div>
             </div>
           </div>
